@@ -1,1 +1,0 @@
-import"./app-CH0sErOZ.js";import{a as e,i as t,n,r,t as i}from"./watch-panel-CXAvvAG4.js";/* empty css                  */var a=document.getElementById(`app`);if(a){let o=e(a,{variant:`real`}),s=n(o);i(o,s.root);let c=null;o.toolbar.onSelect(e=>{if(e===`program`){if(!c){let e=r(o,o.panels.program),n=t(o,o.panels.program,e);c={refresh:()=>{e.refresh(),n.refresh()}}}c.refresh()}})}

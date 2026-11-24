@@ -1,0 +1,21 @@
+{
+  "name": "入 Program 示範",
+  "short_name": "Program 示範",
+  "start_url": "/demo.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#20242c",
+  "theme_color": "#20242c",
+  "icons": [
+    {
+      "src": "/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
